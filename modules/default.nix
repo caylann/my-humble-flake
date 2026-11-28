@@ -13,7 +13,6 @@
     ./steam.nix
     ./stylix.nix
     ./sudo.nix
-    ./sway.nix
     ./user.nix
     ./xdg.nix
   ];

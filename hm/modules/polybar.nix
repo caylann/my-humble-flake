@@ -11,8 +11,14 @@ let
       fetchSubmodules = true;
     };
     buildInputs = (oldAttrs.buildInputs or [ ]) ++ [ pkgs.jsoncpp ];
+    postPatch = (oldAttrs.postPatch or "") + ''
+      substituteInPlace lib/dwmipcpp/CMakeLists.txt \
+        --replace-quiet "c++11" "c++17" \
+        --replace-quiet "CXX_STANDARD 11" "CXX_STANDARD 17"
+    '';
     cmakeFlags = (oldAttrs.cmakeFlags or [ ]) ++ [
       "-DCMAKE_POLICY_VERSION_MINIMUM=3.5"
+      "-DCMAKE_CXX_STANDARD=17"
     ];
   });
 in

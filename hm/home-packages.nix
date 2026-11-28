@@ -9,15 +9,15 @@
     imv
     kdePackages.okular
     libreoffice
-    librewolf
     mpv
     obsidian
     obs-studio
     qalculate-gtk
-    vesktop
+    telegram-desktop
 
     # Software I use
     alacritty
+    cmus
     flameshot
     ranger
     rofi-unwrapped
@@ -29,6 +29,7 @@
     fzf
     htop
     mediainfo
+    ncdu
     ntfs3g
     pfetch
     playerctl

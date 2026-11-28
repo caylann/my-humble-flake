@@ -12,15 +12,10 @@
     ];
 
     systemPackages = with pkgs; [
-      amneziawg-go
       amneziawg-tools
       gcc
-      linuxPackages_latest.amneziawg
+      linuxPackages.amneziawg
     ];
-
-    sessionVariables = {
-      GSK_RENDERER = "gl";
-    };
 
     defaultPackages = [ ];
   };

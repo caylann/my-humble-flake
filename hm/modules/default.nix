@@ -2,12 +2,10 @@
   imports = [
     ./bash.nix
     ./git.nix
-    ./dotfiles_symlinks.nix
+    ./librewolf.nix
     ./polybar.nix
     ./stylix.nix
-    ./sway.nix
-    ./telegram-tray.nix
-    ./waybar.nix
+    ./vesktop-tray.nix
     ./xdg.nix
   ];
 }
