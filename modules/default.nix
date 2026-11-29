@@ -5,15 +5,14 @@
     ./boot.nix
     ./dwm.nix
     ./env.nix
-    ./flatpak.nix
     ./hw.nix
     ./net.nix
     ./nh.nix
     ./printing.nix
-    ./steam.nix
     ./stylix.nix
     ./sudo.nix
     ./user.nix
+    ./virt.nix
     ./xdg.nix
   ];
 }

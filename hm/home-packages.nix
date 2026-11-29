@@ -4,9 +4,7 @@
   home.packages = with pkgs; [
 
     # Desktop apps
-    anki
     gthumb
-    imv
     kdePackages.okular
     libreoffice
     mpv
@@ -23,21 +21,15 @@
     rofi-unwrapped
 
     # CLI utils
-    cava
-    colorpanes
     fastfetch
     fzf
     htop
-    mediainfo
     ncdu
     ntfs3g
     pfetch
-    playerctl
     ripgrep
-    udisks
     ueberzugpp
     unzip
-    w3m
     wget
     xsel
     yt-dlp

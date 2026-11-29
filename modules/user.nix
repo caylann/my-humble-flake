@@ -7,7 +7,14 @@
     defaultUserShell = pkgs.bash;
     users.${user} = {
       isNormalUser = true;
-      extraGroups = [ "wheel" "audio" "video" "input" ];
+      extraGroups = [
+        "wheel"
+        "audio"
+        "video"
+        "input"
+        "libvirtd"
+        "kvm"
+      ];
     };
   };
 }

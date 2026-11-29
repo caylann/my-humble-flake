@@ -4,19 +4,7 @@
   environment.systemPackages = with pkgs; [
     nerd-fonts.terminess-ttf
     noto-fonts
-    noto-fonts-color-emoji
   ];
-
-  fonts = {
-    fontconfig = {
-      antialias = true;
-      hinting = {
-        enable = true;
-        style = "slight";
-      };
-      subpixel.rgba = "none";
-    };
-  };
 
   stylix = {
     enable = true;
@@ -51,10 +39,6 @@
     };
 
     fonts = {
-      emoji = {
-        name = "Noto Color Emoji";
-        package = pkgs.noto-fonts-color-emoji;
-      };
       monospace = {
         name = "Terminess Nerd Font";
         package = pkgs.nerd-fonts.terminess-ttf;
