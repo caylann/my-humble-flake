@@ -10,16 +10,16 @@
 
   boot.initrd.availableKernelModules = [ "nvme" "xhci_pci" "ahci" "usb_storage" "usbhid" "sd_mod" ];
   boot.initrd.kernelModules = [ ];
-  boot.kernelModules = [ ];
+  boot.kernelModules = [ "kvm-amd" ];
   boot.extraModulePackages = [ ];
 
   fileSystems."/" =
-    { device = "/dev/disk/by-uuid/6df9d5cc-0d2b-4a3f-9a54-720fbe7013d9";
+    { device = "/dev/disk/by-uuid/cf887f0c-dc05-48c3-8acb-a036de94f030";
       fsType = "ext4";
     };
 
   fileSystems."/boot" =
-    { device = "/dev/disk/by-uuid/C78C-68AA";
+    { device = "/dev/disk/by-uuid/86BC-9D02";
       fsType = "vfat";
       options = [ "fmask=0022" "dmask=0022" ];
     };

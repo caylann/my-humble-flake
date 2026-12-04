@@ -3,6 +3,7 @@
     ./bash.nix
     ./git.nix
     ./librewolf.nix
+    ./obsidian
     ./polybar.nix
     ./stylix.nix
     ./vesktop-tray.nix

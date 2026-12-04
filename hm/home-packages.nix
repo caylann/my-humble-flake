@@ -5,10 +5,10 @@
 
     # Desktop apps
     gthumb
+    imv
     kdePackages.okular
     libreoffice
     mpv
-    obsidian
     obs-studio
     qalculate-gtk
     telegram-desktop

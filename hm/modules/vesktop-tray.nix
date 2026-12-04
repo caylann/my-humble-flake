@@ -21,7 +21,23 @@ let
   };
 in
 {
-  home.packages = [
-    vesktop-tray
-  ];
+  home.packages = [ vesktop-tray ];
+
+  programs.vesktop = {
+    enable = true;
+    package = null;
+    vencord.settings = {
+      useQuickCss = true;
+      enabledThemes = [ "stylix.theme.css" ];
+      quickCss = ''
+        *, *::before, *::after {
+          border-radius: 0px !important;
+        }
+
+        foreignObject {
+          mask: none !important;
+        }
+      '';
+    };
+  };
 }

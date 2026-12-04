@@ -12,9 +12,9 @@ case "$1" in
   ;;
 *)
   if ip link show "$INTERFACE" >/dev/null 2>&1; then
-    echo "%{F#a6e3a1}AWG: ON%{F-}"
+    echo "%{F#f5f5f5}awg: on%{F-}"
   else
-    echo "%{F#f38ba8}AWG: OFF%{F-}"
+    echo "%{F#f5f5f5}awg: off%{F-}"
   fi
   ;;
 esac

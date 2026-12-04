@@ -24,6 +24,17 @@
       };
     };
 
+    desktopEntries."org.telegram.desktop" = {
+      name = "Telegram Desktop";
+      genericName = "Messaging";
+      exec = "Telegram -- %u";
+      icon = "telegram";
+      terminal = false;
+      type = "Application";
+      categories = [ "Chat" "Network" "InstantMessaging" ];
+      mimeType = [ "x-scheme-handler/tg" ];
+    };
+
     configFile = {
       "nvim".source = config.lib.file.mkOutOfStoreSymlink "/home/${user}/nixos/dotfiles/nvim";
 

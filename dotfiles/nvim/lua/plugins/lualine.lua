@@ -1,8 +1,11 @@
 return {
   {
     "nvim-lualine/lualine.nvim",
-    opts = function(_, opts)
-      opts.sections.lualine_z = {}
-    end,
+    dependencies = {
+      "nvim-tree/nvim-web-devicons",
+    },
+    opts = {
+      theme = "monochrome",
+    },
   },
 }

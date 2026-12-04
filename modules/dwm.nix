@@ -52,9 +52,9 @@
         (
           while [ ! -S /tmp/dwm.sock ]; do
             sleep 0.1
-          done
-          sleep 0.5
-          /etc/profiles/per-user/${user}/bin/polybar example >/tmp/polybar.log 2>&1
+            done
+            sleep 0.5
+            /etc/profiles/per-user/${user}/bin/polybar example >/tmp/polybar.log 2>&1
         ) &
       '';
     };

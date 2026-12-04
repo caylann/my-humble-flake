@@ -7,6 +7,7 @@
       "privacy.clearOnShutdown.cookies" = false;
       "privacy.clearOnShutdown.sessions" = false;
       "privacy.sanitize.sanitizeOnShutdown" = false;
+      "toolkit.legacyUserProfileCustomizations.stylesheets" = false;
     };
 
     profiles.default = {
@@ -16,11 +17,7 @@
 
       settings = {
         "toolkit.legacyUserProfileCustomizations.stylesheets" = true;
-
         "browser.zoom.full" = false;
-
-        "sidebar.revamp" = true;
-        "sidebar.verticalTabs" = true;
       };
 
       userChrome = ''

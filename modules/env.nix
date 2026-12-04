@@ -15,7 +15,6 @@
       amneziawg-tools
       gcc
       linuxPackages.amneziawg
-      virt-viewer
     ];
 
     defaultPackages = [ ];

@@ -1,2 +1,15 @@
--- bootstrap lazy.nvim, LazyVim and your plugins
+require("config.options")
+require("config.keybinds")
 require("config.lazy")
+require('lualine').setup {
+  options = {
+    section_separators = { left = '', right = ''},
+    component_separators = { left = '│', right = '│'},
+  },
+}
+require("telescope").setup({
+  defaults = {
+    border = true,
+    borderchars = { "─", "│", "─", "│", "┌", "┐", "┘", "└" },
+  },
+})

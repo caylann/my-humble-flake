@@ -9,6 +9,20 @@
     enable = true;
 
     targets = {
+
+      librewolf.enable = false;
+
+      obsidian = {
+        enable = true;
+        vaultNames = [ "caylann" ];
+      };
+
+      vesktop = {
+        enable = true;
+        colors.enable = true;
+        fonts.enable = true;
+      };
+
       gtk = {
         extraCss = ''
           decoration,

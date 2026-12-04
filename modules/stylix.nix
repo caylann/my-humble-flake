@@ -1,7 +1,7 @@
 { pkgs, ... }:
 
 {
-  environment.systemPackages = with pkgs; [
+  fonts.packages = with pkgs; [
     nerd-fonts.terminess-ttf
     noto-fonts
   ];
@@ -14,22 +14,22 @@
       scheme = "monochrome-blue";
       author = "caylann";
 
-      base00 = "070909";
-      base01 = "121617";
-      base02 = "1f2628";
-      base03 = "56666c";
+      base00 = "0f1011";
+      base01 = "121518";
+      base02 = "1f2429";
+      base03 = "566370";
       base04 = "999ea0";
       base05 = "f5f5f5";
       base06 = "f7f8f7";
       base07 = "fbfbfb";
       base08 = "778899";
-      base09 = "859ba3";
+      base09 = "8899aa";
       base0A = "b4c3c8";
       base0B = "999ea0";
       base0C = "d1d5d8";
       base0D = "778899";
-      base0E = "c2cfd4";
-      base0F = "5e7178";
+      base0E = "c0ccd8";
+      base0F = "5e6d7c";
     };
 
     cursor = {

@@ -12,7 +12,7 @@ static const unsigned int gappih    = 5;       /* horiz inner gap between window
 static const unsigned int gappiv    = 5;       /* vert inner gap between windows */
 static const unsigned int gappoh    = 5;       /* horiz outer gap between windows and screen edge */
 static const unsigned int gappov    = 5;       /* vert outer gap between windows and screen edge */
-static       int smartgaps          = 0;       /* 1 means no outer gap when there is only one window */
+static       int smartgaps          = 1;       /* 1 means no outer gap when there is only one window */
 //static const int vertpad            = 10;       /* vertical padding of bar */
 //static const int sidepad            = 10;       /* horizontal padding of bar */
 static const int showbar            = 1;        /* 0 means no bar */
@@ -44,8 +44,8 @@ static const Rule rules[] = {
 	/* class       instance     title        tags mask     isfloating   monitor   borderpx */
 	{ "Gimp",      NULL,        NULL,        0,            1,           -1,       -1 },
 	{ "Firefox",   NULL,        NULL,        1 << 8,       0,           -1,       -1 },
-  { "flameshot", NULL,        NULL,        0,            1,           -1,       0  },
-  { "Flameshot", NULL,        NULL,        0,            1,           -1,       0  },
+	{ "flameshot", NULL,        NULL,        0,            1,           -1,       0  },
+  	{ "Flameshot", NULL,        NULL,        0,            1,           -1,       0  },
 	{ NULL,        "flameshot", NULL,        0,            1,           -1,       0  },
 	{ NULL,        NULL,        "flameshot", 0,            1,           -1,       0  },
 };
@@ -65,18 +65,6 @@ static const Layout layouts[] = {
 	{ "[]=",      tile },    /* first entry is default */
 	{ "><>",      NULL },    /* no layout function means floating behavior */
 	{ "[M]",      monocle },
-  { "[@]",      spiral },
-	{ "[\\]",     dwindle },
-	{ "H[]",      deck },
-	{ "TTT",      bstack },
-	{ "===",      bstackhoriz },
-	{ "HHH",      grid },
-	{ "###",      nrowgrid },
-	{ "---",      horizgrid },
-	{ ":::",      gaplessgrid },
-	{ "|M|",      centeredmaster },
-	{ ">M>",      centeredfloatingmaster },
-	{ "><>",      NULL },    /* no layout function means floating behavior */
 	{ NULL,       NULL },
 
 };
@@ -104,9 +92,9 @@ static const Key keys[] = {
 	/* modifier                     key        function        argument */
 	{ MODKEY,                       XK_d,      spawn,          {.v = dmenucmd } },
 	{ MODKEY,                       XK_Return, spawn,          {.v = termcmd } },
-  { MODKEY,                       XK_Print,  spawn,          {.v = flameshotcmd } },
-  { MODKEY,                       XK_b,      spawn,          {.v = browsercmd } },
-  { MODKEY|ShiftMask,             XK_d,      spawn,          {.v = bookscmd } },
+        { MODKEY,                       XK_Print,  spawn,          {.v = flameshotcmd } },
+        { MODKEY,                       XK_b,      spawn,          {.v = browsercmd } },
+        { MODKEY|ShiftMask,             XK_d,      spawn,          {.v = bookscmd } },
 	{ MODKEY|ShiftMask,             XK_b,      togglebar,      {0} },
 	{ MODKEY,                       XK_k,      focusstack,     {.i = +1 } },
 	{ MODKEY,                       XK_j,      focusstack,     {.i = -1 } },
@@ -118,9 +106,8 @@ static const Key keys[] = {
 	{ MODKEY,                       XK_Tab,    view,           {0} },
 	{ MODKEY,                       XK_q,      killclient,     {0} },
 	{ MODKEY,                       XK_t,      setlayout,      {.v = &layouts[0]} },
-	//{ MODKEY,                       XK_space,      setlayout,      {.v = &layouts[1]} },
+	{ MODKEY|ShiftMask,             XK_f,  setlayout,      {.v = &layouts[1]} },
 	{ MODKEY,                       XK_m,      setlayout,      {.v = &layouts[2]} },
-	{ MODKEY|ShiftMask,             XK_f,      setlayout,      {0} },
 	{ MODKEY,                       XK_space,  togglefloating, {0} },
 	{ MODKEY,                       XK_0,      view,           {.ui = ~0 } },
 	{ MODKEY|ShiftMask,             XK_0,      tag,            {.ui = ~0 } },
