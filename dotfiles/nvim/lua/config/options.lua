@@ -6,4 +6,5 @@ vim.opt.undofile = true
 vim.opt.expandtab = true
 vim.opt.autoindent = true
 vim.opt.smartindent = true
+vim.opt.termguicolors = true
 vim.o.winborder = "solid"

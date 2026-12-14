@@ -1,11 +1,14 @@
 {
   imports = [
     ./audio.nix
+    ./automount.nix
     ./bash.nix
     ./boot.nix
     ./dwm.nix
     ./env.nix
     ./hw.nix
+    ./llama-cpp.nix
+    ./locale.nix
     ./net.nix
     ./nh.nix
     ./printing.nix
@@ -14,5 +17,6 @@
     ./user.nix
     ./virt.nix
     ./xdg.nix
+    ./zram.nix
   ];
 }

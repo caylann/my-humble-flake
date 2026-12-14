@@ -24,6 +24,7 @@
       };
 
       gtk = {
+
         extraCss = ''
           decoration,
           window,

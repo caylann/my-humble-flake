@@ -7,6 +7,17 @@
 
 {
   xdg = {
+    enable = true;
+
+    userDirs = {
+      enable = true;
+      createDirectories = true;
+
+      desktop = null;
+      publicShare = null;
+      templates = null;
+    };
+
     portal = {
       enable = true;
       extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
@@ -33,6 +44,15 @@
       type = "Application";
       categories = [ "Chat" "Network" "InstantMessaging" ];
       mimeType = [ "x-scheme-handler/tg" ];
+    };
+
+    desktopEntries."org.kde.kid3-qt" = {
+      name = "Kid3-qt";
+      genericName = "Audio Tagger";
+      exec = "kid3-qt /media/Music";
+      icon = "kid3-qt";
+      terminal = false;
+      categories = [ "AudioVideo" "Audio" "AudioVideoEditing" ];
     };
 
     configFile = {
@@ -128,6 +148,19 @@
         Name=Neovim wrapper
         NoDisplay=true
       '';
+      "applications/thunar-bulk-rename.desktop".text = ''
+        [Desktop Entry]
+        Type=Application
+        Name=Bulk Rename
+        NoDisplay=true
+      '';
+      "applications/thunar-settings.desktop".text = ''
+        [Desktop Entry]
+        Type=Application
+        Name=Thunar Preferences
+        NoDisplay=true
+      '';
+ 
     };
   };
 }

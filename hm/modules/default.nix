@@ -2,6 +2,7 @@
   imports = [
     ./bash.nix
     ./git.nix
+    ./gtk.nix
     ./librewolf.nix
     ./obsidian
     ./polybar.nix

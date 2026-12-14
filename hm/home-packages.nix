@@ -4,14 +4,15 @@
   home.packages = with pkgs; [
 
     # Desktop apps
-    gthumb
     imv
     kdePackages.okular
+    kid3-qt
     libreoffice
     mpv
     obs-studio
     qalculate-gtk
     telegram-desktop
+    thunar
 
     # Software I use
     alacritty
@@ -26,12 +27,14 @@
     htop
     ncdu
     ntfs3g
+    nvtopPackages.amd
     pfetch
+    rockbox-utility
     ripgrep
     ueberzugpp
     unzip
     wget
-    xsel
+    xclip 
     yt-dlp
     zip
 
