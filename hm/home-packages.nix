@@ -12,12 +12,12 @@
     obs-studio
     qalculate-gtk
     telegram-desktop
-    thunar
 
     # Software I use
     alacritty
     cmus
     flameshot
+    neovim
     ranger
     rofi-unwrapped
 
@@ -35,18 +35,7 @@
     unzip
     wget
     xclip 
-    yt-dlp
     zip
-
-    # For Neovim
-    neovim
-    tree-sitter
-    clang-tools
-    lua-language-server
-    stylua
-    nil
-    nixfmt
-    statix
 
   ];
 }

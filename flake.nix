@@ -14,11 +14,6 @@
       url = "github:danth/stylix/release-26.05";
       inputs.nixpkgs.follows = "nixpkgs";
     };
-
-    zapret-discord-youtube = {
-      url = "github:kartavkun/zapret-discord-youtube";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs =
@@ -45,7 +40,6 @@
         modules = [
           ./configuration.nix
           inputs.stylix.nixosModules.stylix
-          inputs.zapret-discord-youtube.nixosModules.withTestTools
           home-manager.nixosModules.home-manager
           {
             home-manager = {

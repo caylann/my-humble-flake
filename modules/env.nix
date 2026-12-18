@@ -1,7 +1,7 @@
 { pkgs, user, ... }:
 
 {
-  nixpkgs.config.allowUnfree = true;
+  nixpkgs.config.allowUnfree = false;
 
   environment = {
     etc."amnezia/amneziawg/warp.conf".source = "/home/${user}/warp.conf";
@@ -13,8 +13,11 @@
 
     systemPackages = with pkgs; [
       amneziawg-tools
-      gcc
       linuxPackages.amneziawg
+      gcc
+      gdb
+      fpc
+      nasm
     ];
 
     defaultPackages = [ ];

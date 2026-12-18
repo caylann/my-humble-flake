@@ -4,7 +4,7 @@
   services.printing = {
     enable = true;
     drivers = with pkgs; [
-      cnijfilter2
+      #cnijfilter2
       gutenprint
       cups-bjnp
     ];
