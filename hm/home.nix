@@ -13,6 +13,7 @@
       EDITOR = "nvim";
       VISUAL = "nvim";
       TERMINAL = "alacritty";
+      NNN_FCOLORS = "030304020005060809030509";
     };
 
   };

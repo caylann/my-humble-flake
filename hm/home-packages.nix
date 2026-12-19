@@ -18,20 +18,21 @@
     cmus
     flameshot
     neovim
-    ranger
+    nnn
     rofi-unwrapped
+    tmux
 
     # CLI utils
     fastfetch
     fzf
     htop
     ncdu
+    nix-tree
     ntfs3g
     nvtopPackages.amd
     pfetch
     rockbox-utility
     ripgrep
-    ueberzugpp
     unzip
     wget
     xclip 

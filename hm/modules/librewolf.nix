@@ -1,6 +1,10 @@
+{ pkgs, ... }:
+
 {
   programs.librewolf = {
     enable = true;
+
+    nativeMessagingHosts = [ pkgs.tridactyl-native ];
 
     settings = {
       "identity.fxaccounts.enabled" = true;

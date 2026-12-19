@@ -8,3 +8,6 @@ vim.opt.autoindent = true
 vim.opt.smartindent = true
 vim.opt.termguicolors = true
 vim.o.winborder = "solid"
+vim.opt.conceallevel = 1
+vim.g.loaded_netrw = 1
+vim.g.loaded_netrwPlugin = 1

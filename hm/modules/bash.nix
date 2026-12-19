@@ -7,6 +7,8 @@
 
       awgu = "sudo awg-quick up warp";
       awgd = "sudo awg-quick down warp";
+
+      obsv = "nvim ~/vaults";
     };
 
     initExtra = ''

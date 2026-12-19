@@ -18,6 +18,13 @@
       templates = null;
     };
 
+    mimeApps = {
+      enable = true;
+      defaultApplications = {
+        "application/pdf" = [ "org.kde.okular.desktop" ];
+      };
+    };
+
     portal = {
       enable = true;
       extraPortals = [ pkgs.xdg-desktop-portal-gtk ];
@@ -70,9 +77,11 @@
 
       "picom".source = config.lib.file.mkOutOfStoreSymlink "/home/${user}/nixos/dotfiles/picom";
 
-      "ranger".source = config.lib.file.mkOutOfStoreSymlink "/home/${user}/nixos/dotfiles/ranger";
-
       "polybar".source = config.lib.file.mkOutOfStoreSymlink "/home/${user}/nixos/dotfiles/polybar";
+
+      "tridactyl".source = config.lib.file.mkOutOfStoreSymlink "/home/${user}/nixos/dotfiles/tridactyl";
+
+      "tmux".source = config.lib.file.mkOutOfStoreSymlink "/home/${user}/nixos/dotfiles/tmux";
     };
   };
 }

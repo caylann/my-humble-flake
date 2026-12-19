@@ -13,3 +13,6 @@ require("telescope").setup({
     borderchars = { "─", "│", "─", "│", "┌", "┐", "┘", "└" },
   },
 })
+require("transparent").setup({
+  exclude_groups = { "CursorLine" },
+})

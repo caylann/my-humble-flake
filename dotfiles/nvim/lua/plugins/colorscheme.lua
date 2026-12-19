@@ -19,6 +19,7 @@ return {
           vim.api.nvim_set_hl(0, "Normal", { fg = "#F5F5F5", bg = black })
 	  vim.api.nvim_set_hl(0, "NormalNC", { fg = "#F5F5F5", bg = black })
           vim.api.nvim_set_hl(0, "Comment", { fg = "#666666", italic = true })
+          vim.api.nvim_set_hl(0, "CursorLine", { bg = "#333333" })
           vim.api.nvim_set_hl(0, "StatusLine", { fg = "#F5F5F5", bg = "#222222" })
           vim.api.nvim_set_hl(0, "LineNr", { fg = "#444444", bg = black })
           vim.api.nvim_set_hl(0, "PmenuSel", { fg = black, bg = "#F5F5F5", bold = true })
