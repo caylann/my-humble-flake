@@ -1,20 +1,28 @@
-{ pkgs, user, ... }:
+{ config, pkgs, user, ... }:
 
 {
   networking = {
     networkmanager = {
       enable = true;
-      dns = "none";
     };
 
     hostName = "nixie";
-    nameservers = [ "127.0.0.1" ];
-    dhcpcd.extraConfig = "nohook resolv.conf";
 
     wg-quick.interfaces.warp = {
       type = "amneziawg";
       configFile = "/home/${user}/warp.conf";
       autostart = true;
     };
+  };
+
+  services.resolved.enable = true;
+
+  boot.extraModulePackages = with config.boot.kernelPackages; [ amneziawg ];
+  environment = { 
+    etc."amnezia/amneziawg/warp.conf".source = "/home/${user}/warp.conf";
+    systemPackages = with pkgs; [
+      amneziawg-tools
+      linuxPackages.amneziawg
+    ];
   };
 }

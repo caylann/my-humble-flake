@@ -16,7 +16,7 @@ static       int smartgaps          = 1;       /* 1 means no outer gap when ther
 //static const int vertpad            = 10;       /* vertical padding of bar */
 //static const int sidepad            = 10;       /* horizontal padding of bar */
 static const int showbar            = 1;        /* 0 means no bar */
-static const int topbar             = 0;        /* 0 means bottom bar */
+static const int topbar             = 1;        /* 0 means bottom bar */
 static const int usealtbar          = 1;        /* 1 means use non-dwm status bar */
 static const char *altbarclass      = "Polybar"; /* Alternate bar class name */
 static const char *altbarcmd        = ""; /* Alternate bar launch command */
@@ -34,7 +34,7 @@ static const char *colors[][3]      = {
 };
 
 /* tagging */
-static const char *tags[] = { "1", "2", "3", "4", "5", "6", "7" };
+static const char *tags[] = { "I", "II", "III", "IV", "V" };
 
 static const Rule rules[] = {
 	/* xprop(1):
@@ -87,6 +87,7 @@ static const char *termcmd[]  = { "alacritty", NULL };
 static const char *flameshotcmd[] = { "flameshot", "gui", NULL };
 static const char *browsercmd[] = { "librewolf", NULL };
 static const char *bookscmd[] = { "rofi", "-show", "books", "-modi", "books:~/nixos/dotfiles/rofi/bin/rofi-books.sh", NULL };
+static const char *powercmd[] = { "dmenu-power", NULL };
 
 static const Key keys[] = {
 	/* modifier                     key        function        argument */
@@ -95,6 +96,7 @@ static const Key keys[] = {
         { MODKEY,                       XK_Print,  spawn,          {.v = flameshotcmd } },
         { MODKEY,                       XK_b,      spawn,          {.v = browsercmd } },
         { MODKEY|ShiftMask,             XK_d,      spawn,          {.v = bookscmd } },
+        { MODKEY|ShiftMask,             XK_e,      spawn,          {.v = powercmd } },
 	{ MODKEY|ShiftMask,             XK_b,      togglebar,      {0} },
 	{ MODKEY,                       XK_k,      focusstack,     {.i = +1 } },
 	{ MODKEY,                       XK_j,      focusstack,     {.i = -1 } },
@@ -120,8 +122,8 @@ static const Key keys[] = {
 	TAGKEYS(                        XK_3,                      2)
 	TAGKEYS(                        XK_4,                      3)
 	TAGKEYS(                        XK_5,                      4)
-        TAGKEYS(                        XK_6,                      5)
-	TAGKEYS(                        XK_7,                      6)
+        //TAGKEYS(                        XK_6,                      5)
+	//TAGKEYS(                        XK_7,                      6)
 	//TAGKEYS(                        XK_8,                      7)
 	//TAGKEYS(                        XK_9,                      8)
 	{ MODKEY|ShiftMask,             XK_c,      quit,           {0} },

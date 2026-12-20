@@ -17,22 +17,20 @@
     alacritty
     cmus
     flameshot
-    neovim
     nnn
+    rockbox-utility
     rofi-unwrapped
     tmux
 
     # CLI utils
     fastfetch
-    fzf
     htop
     ncdu
     nix-tree
     ntfs3g
     nvtopPackages.amd
     pfetch
-    rockbox-utility
-    ripgrep
+    ueberzugpp
     unzip
     wget
     xclip 

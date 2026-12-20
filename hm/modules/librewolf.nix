@@ -12,6 +12,10 @@
       "privacy.clearOnShutdown.sessions" = false;
       "privacy.sanitize.sanitizeOnShutdown" = false;
       "toolkit.legacyUserProfileCustomizations.stylesheets" = false;
+      "gfx.webrender.all" = true;
+      "gfx.webrender.software" = false;
+      "layers.acceleration.force-enabled" = true;
+      "gfx.x11-egl.force-enabled" = true;
     };
 
     profiles.default = {

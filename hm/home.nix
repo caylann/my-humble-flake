@@ -2,6 +2,7 @@
   imports = [
     ./modules
     ./home-packages.nix
+    ./nvim-packages.nix
   ];
 
   home = {
@@ -14,6 +15,8 @@
       VISUAL = "nvim";
       TERMINAL = "alacritty";
       NNN_FCOLORS = "030304020005060809030509";
+      NNN_FIFO="/tmp/nnn.fifo";
+      NNN_PLUG="p:preview-tui";
     };
 
   };

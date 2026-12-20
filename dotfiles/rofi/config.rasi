@@ -8,9 +8,3 @@ configuration {
     run-shell-command: "{terminal} -e bash -ic '{cmd}'";
     drun-use-desktop-cache: false;
 }
-
-window {
-    location: south west;
-    anchor:   south west;
-    y-offset: -30px;
-}

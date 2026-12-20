@@ -82,6 +82,8 @@
       "tridactyl".source = config.lib.file.mkOutOfStoreSymlink "/home/${user}/nixos/dotfiles/tridactyl";
 
       "tmux".source = config.lib.file.mkOutOfStoreSymlink "/home/${user}/nixos/dotfiles/tmux";
+
+      "nnn".source = config.lib.file.mkOutOfStoreSymlink "/home/${user}/nixos/dotfiles/nnn";
     };
   };
 }

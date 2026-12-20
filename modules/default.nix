@@ -4,6 +4,7 @@
     ./automount.nix
     ./bash.nix
     ./boot.nix
+    ./dmenu.nix
     ./dwm.nix
     ./env.nix
     ./hw.nix

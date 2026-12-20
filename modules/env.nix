@@ -12,8 +12,6 @@
     ];
 
     systemPackages = with pkgs; [
-      amneziawg-tools
-      linuxPackages.amneziawg
       gcc
       gdb
       fpc
