@@ -1,0 +1,1 @@
+The reason that I don't use Nix to configure some software is because I want to make them portable to another distros, so you can use it on Arch, Gentoo, etc. and when it comes to configuring, Nix has such a lack of documentation and so it's really hard to find variables or options for configuring things. 
