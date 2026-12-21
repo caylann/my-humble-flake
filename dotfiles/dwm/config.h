@@ -32,7 +32,7 @@ static const char *colors[][3]      = {
 };
 
 /* tagging */
-static const char *tags[] = { "", "", "", "", "" };
+static const char *tags[] = { "[term]", "[brws]", "[chat]", "[edct]", "[musc]" };
 
 static const Rule rules[] = {
 	/* xprop(1):
