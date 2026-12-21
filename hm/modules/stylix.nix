@@ -12,11 +12,6 @@
 
       librewolf.enable = false;
 
-      obsidian = {
-        enable = true;
-        vaultNames = [ "caylann" ];
-      };
-
       vesktop = {
         enable = true;
         colors.enable = true;

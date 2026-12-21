@@ -4,11 +4,9 @@
     ./automount.nix
     ./bash.nix
     ./boot.nix
-    ./dmenu.nix
     ./dwm.nix
     ./env.nix
     ./hw.nix
-    ./llama-cpp.nix
     ./locale.nix
     ./net.nix
     ./nh.nix

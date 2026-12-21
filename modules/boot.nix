@@ -2,8 +2,8 @@
 
 {
   boot = {
-    kernelPackages = pkgs.linuxPackages;
-    # kernelModules = [ "kvm-amd" ];
+    kernelPackages = pkgs.linuxPackages_latest;
+    kernelModules = [ "kvm-amd" ];
 
     kernelParams = [ "video=1920x1080@60" ];
 

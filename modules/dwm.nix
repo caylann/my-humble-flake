@@ -1,8 +1,4 @@
-{
-  pkgs,
-  user,
-  ...
-}:
+{ pkgs, user, ... }:
 
 {
   services.displayManager.ly.enable = true;

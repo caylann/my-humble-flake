@@ -22,7 +22,7 @@
     etc."amnezia/amneziawg/warp.conf".source = "/home/${user}/warp.conf";
     systemPackages = with pkgs; [
       amneziawg-tools
-      linuxPackages.amneziawg
+      linuxPackages_latest.amneziawg
     ];
   };
 }

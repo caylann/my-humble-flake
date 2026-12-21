@@ -42,26 +42,6 @@
       };
     };
 
-    desktopEntries."org.telegram.desktop" = {
-      name = "Telegram Desktop";
-      genericName = "Messaging";
-      exec = "Telegram -- %u";
-      icon = "telegram";
-      terminal = false;
-      type = "Application";
-      categories = [ "Chat" "Network" "InstantMessaging" ];
-      mimeType = [ "x-scheme-handler/tg" ];
-    };
-
-    desktopEntries."org.kde.kid3-qt" = {
-      name = "Kid3-qt";
-      genericName = "Audio Tagger";
-      exec = "kid3-qt /media/Music";
-      icon = "kid3-qt";
-      terminal = false;
-      categories = [ "AudioVideo" "Audio" "AudioVideoEditing" ];
-    };
-
     configFile = {
       "nvim".source = config.lib.file.mkOutOfStoreSymlink "/home/${user}/nixos/dotfiles/nvim";
 

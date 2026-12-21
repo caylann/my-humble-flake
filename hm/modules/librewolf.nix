@@ -85,25 +85,25 @@
 
       userContent = ''
         @-moz-document url-prefix("about:") {
-        	body {
-        		background-color: #0f1011 !important;
-        		color: #f5f5f5 !important;
-        	}
+          body {
+            background-color: #0f1011 !important;
+            color: #f5f5f5 !important;
+          }
         
-        	* {
-        		border-radius: 0px !important;
-        	}
+          * {
+            border-radius: 0px !important;
+          }
         
-        	button:hover, .button:hover {
-        		background-color: #778899!important;
-        		color: #0f1011 !important;
-        	}
+          button:hover, .button:hover {
+            background-color: #778899!important;
+            color: #0f1011 !important;
+          }
         
-        	* {
-        		--text-color:							#f5f5f5 !important;
-        		--color-accent-primary:					light-dark(#77889955, #778899) !important;
-        		--color-accent-secondary:				light-dark(#f5f5f555, #f5f5f5) !important;
-        	}
+          * {
+            --text-color: #f5f5f5 !important;
+            --color-accent-primary: light-dark(#77889955, #778899) !important;
+            --color-accent-secondary: light-dark(#f5f5f555, #f5f5f5) !important;
+          }
         
         }
       '';

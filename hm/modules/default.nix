@@ -5,7 +5,6 @@
     ./gtk.nix
     ./librewolf.nix
     ./nstv.nix
-    ./opencode.nix
     ./polybar.nix
     ./stylix.nix
     ./vesktop-tray.nix

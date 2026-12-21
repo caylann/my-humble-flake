@@ -11,6 +11,7 @@
   };
 
   systemd.user.services.automount-drives = {
+    restartIfChanged = false;
     after = [ "graphical-session.target" ];
     wantedBy = [ "default.target" ];
     serviceConfig = {

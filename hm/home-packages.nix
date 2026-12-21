@@ -11,6 +11,7 @@
     mpv
     obs-studio
     qalculate-gtk
+    rockbox-utility
     telegram-desktop
 
     # Software I use
@@ -18,7 +19,6 @@
     cmus
     flameshot
     nnn
-    rockbox-utility
     rofi-unwrapped
     tmux
 
