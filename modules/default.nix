@@ -1,7 +1,7 @@
 {
   imports = [
     ./audio.nix
-    ./automount.nix
+    ./automount_and_sync.nix
     ./bash.nix
     ./boot.nix
     ./dwm.nix
