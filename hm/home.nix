@@ -3,6 +3,7 @@
     ./modules
     ./home-packages.nix
     ./nvim-packages.nix
+    ~/nixoslocal/hm
   ];
 
   home = {

@@ -1,7 +1,6 @@
 {
   imports = [
     ./audio.nix
-    ./automount_and_sync.nix
     ./bash.nix
     ./boot.nix
     ./dwm.nix
@@ -10,7 +9,6 @@
     ./locale.nix
     ./net.nix
     ./nh.nix
-    ./printing.nix
     ./stylix.nix
     ./sudo.nix
     ./user.nix

@@ -19,6 +19,5 @@ return {
       },
     },
     replace_netrw = "picker",
-    auto_close = true,
   },
 }

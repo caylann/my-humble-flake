@@ -2,6 +2,7 @@
   imports = [
     ./hardware-configuration.nix
     ./modules
+    ~/nixoslocal/system
   ];
 
   time.timeZone = "Europe/Samara";
@@ -13,5 +14,5 @@
 
   documentation.nixos.enable = false;
 
-  system.stateVersion = "26.05";
+  system.stateVersion = "26.11";
 }

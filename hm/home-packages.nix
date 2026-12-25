@@ -28,7 +28,6 @@
     ntfs3g
     nvtopPackages.amd
     pfetch
-    ueberzugpp
     unzip
     wget
     xclip 
