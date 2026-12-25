@@ -55,6 +55,8 @@
         --no-perms --no-owner --no-group \
         --exclude="System Volume Information" \
         --exclude=".rockbox" \
+        --exclude="OSTs/" \
+        --exclude=".player_exclude/" \
         "$SRC" "$DEST"
 
       sync

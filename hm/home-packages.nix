@@ -12,11 +12,9 @@
     obs-studio
     qalculate-gtk
     rockbox-utility
-    telegram-desktop
 
     # Software I use
     alacritty
-    cmus
     flameshot
     nnn
     rofi-unwrapped

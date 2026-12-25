@@ -9,6 +9,7 @@
   stylix = {
     enable = true;
     polarity = "dark";
+    targets.console.enable = false;
 
     base16Scheme = {
       scheme = "monochrome-blue";

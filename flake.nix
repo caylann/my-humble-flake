@@ -14,6 +14,11 @@
       url = "github:danth/stylix/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    zapret-discord-youtube = {
+      url = "github:kartavkun/zapret-discord-youtube";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =
@@ -31,15 +36,11 @@
         system = "x86_64-linux";
         specialArgs = {
           inherit inputs user;
-
-          pkgs-unstable = import inputs.nixpkgs-unstable {
-            system = "x86_64-linux";
-            config.allowUnfree = true;
-          };
         };
         modules = [
           ./configuration.nix
           inputs.stylix.nixosModules.stylix
+          inputs.zapret-discord-youtube.nixosModules.withTestTools
           home-manager.nixosModules.home-manager
           {
             home-manager = {
