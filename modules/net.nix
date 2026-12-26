@@ -11,7 +11,7 @@
     wg-quick.interfaces.warp = {
       type = "amneziawg";
       configFile = "/home/${user}/warp.conf";
-      autostart = false;
+      autostart = true;
     };
   };
 
@@ -31,7 +31,7 @@
     configName = "general (ALT4)";
     testTools.enable = true;
 
-    gameFilter = "null";  # или "all", "tcp", "udp"
+    gameFilter = "null";
     youtubeWs = "ws-disorder2";
     ipv6 = false;
     listExclude = [ "ubisoft.com" "origin.com" ];
